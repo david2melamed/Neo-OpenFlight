@@ -1,3 +1,15 @@
+## About this fork
+
+This repository is David Melamed's working fork of the open-source [OpenFlight](https://github.com/open-flight/openflight) golf launch monitor created by Coleman Rollins.
+
+David assembled and configured a working hardware build on a Raspberry Pi 5 with an OPS243-A 24 GHz Doppler radar, TI IWR6843LEVM 60 GHz radar, 7-inch DSI touchscreen, X1202 battery board, and 3D-printed v3 case.
+
+On this `tracer` branch he added `ui/public/tracer.html`: a live mobile ball-flight tracer page that displays side and top views of each shot, along with carry, apex, and left/right distance.
+
+The original OpenFlight README follows.
+
+---
+
 <p align="center">
 <img src="./ui/public/openflightlogo.svg">
   DIY Golf Launch Monitor using the OPS243-A Doppler Radar.
