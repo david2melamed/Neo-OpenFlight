@@ -22,6 +22,46 @@
 > [!WARNING]
 > **This project is in active development.** Features may be incomplete, unstable, or change without notice. Contributions and bug reports are welcome!
 
+## The build
+
+I built this physical golf launch monitor. Neo-OpenFlight is my fork of the open-source [OpenFlight](https://github.com/open-flight/openflight) project, which provides the original software and the design for the printed case.
+
+This unit contains:
+
+- Raspberry Pi 5
+- OPS243-A 24 GHz Doppler radar
+- TI IWR6843LEVM 60 GHz FMCW radar
+- 7-inch DSI screen
+- X1202 battery board
+- 3D-printed v3 case
+
+The photos show the unit as assembled, including the blue tape holding parts of the case together.
+
+<p align="center">
+  <a href="./build-photos/neo-openflight-front.jpg"><img src="./build-photos/neo-openflight-front.jpg" alt="Front of the Neo-OpenFlight launch monitor, showing the 7-inch screen above two exposed radar boards" width="600"></a><br>
+  <em>Front: the 7-inch screen above the two radar boards.</em>
+</p>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="./build-photos/neo-openflight-front-side.jpg"><img src="./build-photos/neo-openflight-front-side.jpg" alt="Front three-quarter view of the green printed case and front radar boards" width="280"></a><br>
+      Side angle: the printed case, screen, and front radar boards.
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="./build-photos/neo-openflight-back.jpg"><img src="./build-photos/neo-openflight-back.jpg" alt="Back of the green printed case with a recessed area, power connector, and power button" width="280"></a><br>
+      Back: the recessed rear panel, power connector, and power button.
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="./build-photos/neo-openflight-open-internals.jpg"><img src="./build-photos/neo-openflight-open-internals.jpg" alt="Opened case showing internal wiring and the back of the display board" width="280"></a><br>
+      Opened: internal wiring, display ribbon cable, and the back of the display board.
+    </td>
+  </tr>
+</table>
+
+All four photos are in the [build-photos folder](./build-photos/). The original OpenFlight documentation follows below.
+
+
 ## Overview
 
 OpenFlight is an open-source golf launch monitor built around the OPS243-A
